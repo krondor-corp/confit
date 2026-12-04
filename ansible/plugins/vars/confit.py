@@ -30,8 +30,6 @@ except ImportError:  # ansible-core < 2.19 templates every string
 
 
 class VarsModule(BaseVarsPlugin):
-    REQUIRES_ENABLED = True
-
     def get_vars(self, loader, path, entities, cache=True):
         super().get_vars(loader, path, entities)
         # Attach to the `all` group, so every host gets it at group_vars/all precedence.
